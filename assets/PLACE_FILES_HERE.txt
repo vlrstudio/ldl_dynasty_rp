@@ -1,0 +1,6 @@
+Replace these files — do not rename them:
+
+  logo.png          Official server logo (PNG with transparent background recommended)
+  background.jpg    Full-screen background (JPG or PNG; if you use PNG, also update css/style.css)
+
+The loading screen will keep a dark fallback until these images are present.

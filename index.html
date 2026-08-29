@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>Dynasty — Connexion au royaume</title>
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <div class="scene" id="scene">
+    <div class="bg" aria-hidden="true"></div>
+    <div class="overlay overlay-dim" aria-hidden="true"></div>
+    <div class="overlay overlay-grade" aria-hidden="true"></div>
+    <div class="overlay overlay-vignette" aria-hidden="true"></div>
+    <div class="overlay overlay-mist" aria-hidden="true"></div>
+    <div class="dust" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="frame" aria-hidden="true">
+      <svg class="corner corner-tl" viewBox="0 0 120 120" preserveAspectRatio="xMinYMin meet">
+        <path d="M14 14 H86 M14 14 V86" />
+        <path d="M14 14 H54" />
+        <path d="M22 22 H70 M22 22 V70" />
+        <path d="M14 42 C28 38 38 28 42 14" />
+        <circle cx="14" cy="14" r="2.2" />
+        <circle cx="42" cy="14" r="1.4" />
+        <circle cx="14" cy="42" r="1.4" />
+      </svg>
+      <svg class="corner corner-tr" viewBox="0 0 120 120" preserveAspectRatio="xMaxYMin meet">
+        <path d="M106 14 H34 M106 14 V86" />
+        <path d="M98 22 H50 M98 22 V70" />
+        <path d="M106 42 C92 38 82 28 78 14" />
+        <circle cx="106" cy="14" r="2.2" />
+        <circle cx="78" cy="14" r="1.4" />
+        <circle cx="106" cy="42" r="1.4" />
+      </svg>
+      <svg class="corner corner-bl" viewBox="0 0 120 120" preserveAspectRatio="xMinYMax meet">
+        <path d="M14 106 H86 M14 106 V34" />
+        <path d="M22 98 H70 M22 98 V50" />
+        <path d="M14 78 C28 82 38 92 42 106" />
+        <circle cx="14" cy="106" r="2.2" />
+        <circle cx="42" cy="106" r="1.4" />
+        <circle cx="14" cy="78" r="1.4" />
+      </svg>
+      <svg class="corner corner-br" viewBox="0 0 120 120" preserveAspectRatio="xMaxYMax meet">
+        <path d="M106 106 H34 M106 106 V34" />
+        <path d="M98 98 H50 M98 98 V50" />
+        <path d="M106 78 C92 82 82 92 78 106" />
+        <circle cx="106" cy="106" r="2.2" />
+        <circle cx="78" cy="106" r="1.4" />
+        <circle cx="106" cy="78" r="1.4" />
+      </svg>
+    </div>
+
+    <main class="stage" id="stage">
+      <div class="logo-wrap" id="logoWrap">
+        <div class="logo-halo" aria-hidden="true"></div>
+        <img
+          class="logo"
+          id="logo"
+          src="assets/logo.png"
+          alt="Logo du serveur"
+          draggable="false"
+          onerror="this.className='logo is-missing';this.removeAttribute('src')"
+        >
+      </div>
+
+      <div class="divider" aria-hidden="true">
+        <span class="divider-line"></span>
+        <span class="divider-gem"></span>
+        <span class="divider-line"></span>
+      </div>
+
+      <p class="phase" id="phase">Dynasty RP</p>
+      <p class="status" id="status">Connexion au serveur...</p>
+      <p class="percent" id="percent">0%</p>
+
+      <div class="bar" id="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="bar-cap" aria-hidden="true"></span>
+        <div class="bar-frame">
+          <div class="bar-metal">
+            <div class="bar-track">
+              <div class="bar-fill" id="barFill"></div>
+            </div>
+          </div>
+        </div>
+        <span class="bar-cap" aria-hidden="true"></span>
+      </div>
+
+      <p class="detail" id="detail">Chargement des ressources</p>
+    </main>
+
+    <audio id="ambience" autoplay="autoplay" loop="loop" preload="auto" playsinline>
+      <source src="assets/music/ambience.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script src="js/loading.js?v=7"></script>
+</body>
+</html>
